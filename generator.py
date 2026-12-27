@@ -13,73 +13,71 @@ random.seed(42)
 
 district_rivers = {
     "Thiruvananthapuram": {
-        "Neyyar": 5.0,
-        "Karamana": 4.8,
-        "Vamanapuram": 4.5
+        "Neyyar": 8.0,
+        "Karamana": 10.0,
+        "Vamanapuram": 8.5
     },
     "Kollam": {
-        "Kallada": 5.0,
-        "Ithikkara": 4.7,
-        "Achankovil": 5.0
+        "Kallada": 20.0,
+        "Ithikkara": 28.0,
+        "Achankovil": 10.0
     },
     "Pathanamthitta": {
-        "Pamba": 5.0,
-        "Achankovil": 5.0,
-        "Manimala": 4.8
+        "Pamba": 100.0,
+        "Achankovil": 10.0,
+        "Manimala": 97.2
     },
     "Alappuzha": {
-        "Pamba": 5.0,
-        "Achankovil": 5.0,
-        "Manimala": 4.8
+        "Pamba": 100.0,
+        "Achankovil": 10.0,
+        "Manimala": 97.2
     },
     "Kottayam": {
-        "Meenachil": 4.8,
-        "Manimala": 4.8,
-        "Muvattupuzha": 5.0
+        "Meenachil": 7.16,
+        "Manimala": 97.2,
+        "Muvattupuzha": 24.8
     },
     "Idukki": {
-        "Periyar": 5.5,
-        "Pambar": 4.5,
-        "Muvattupuzha": 5.0
+        "Periyar": 795.2
     },
     "Ernakulam": {
-        "Periyar": 5.5,
-        "Muvattupuzha": 5.0,
-        "Chalakudy": 5.0
+        "Periyar": 795.2,
+        "Muvattupuzha": 24.8,
+        "Chalakudy": 8.1
     },
     "Thrissur": {
-        "Chalakudy": 5.0,
-        "Karuvannur": 4.8,
-        "Keecheri": 4.5
+        "Chalakudy": 8.1,
+        "Karuvannur": 5.14,
+        "Keecheri": 20.0
     },
     "Palakkad": {
-        "Bharathapuzha": 5.5,
-        "Bhavani": 5.0,
-        "Chittur": 4.8
+        "Bharathapuzha": 64.5,
+        "Gayathripuzha": 33.3,
+        "Thoothapuzha": 16.6
     },
     "Malappuram": {
-        "Chaliyar": 5.5,
-        "Kadalundi": 4.8,
-        "Bharathapuzha": 5.5
+        "Chaliyar": 20.0,
+        "Kadalundi": 13.0,
+        "Bharathapuzha": 64.5
     },
     "Kozhikode": {
-        "Chaliyar": 5.5,
-        "Kallayi": 4.5,
-        "Korapuzha": 4.8
+        "Chaliyar": 20.0,
+        "Kallayi": 3.2,
+        "Korapuzha": 4.5
     },
     "Wayanad": {
-        "Kabani": 5.0,
-        "Chaliyar": 5.5,
-        "Baveli": 4.8
+        "Kabini": 711.25,
+        "Chaliyar": 20.0,
+        "Vythiri": 4.5
     },
     "Kannur": {
-        "Valapattanam": 5.0,
-        "Kuppam": 4.8,
-        "Anjarakandi": 4.8
+        "Valapattanam": 18.2,
+        "Kuppam": 6.0,
+        "Anjarakandi": 5.0
     },
     "Kasaragod": {
-        "Chandragiri": 5.0,
-        "Manjeswaram": 4.5
+        "Chandragiri": 37.2,
+        "Manjeswaram": 2.4
     }
 }
 
